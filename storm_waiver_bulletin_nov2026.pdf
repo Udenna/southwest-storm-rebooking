@@ -1,0 +1,65 @@
+Storm Travel Waiver Fare Rules Bulletin (Denver, November 2026)
+Southwest Airlines | Revenue Management - Pricing and Waiver Policy | Issued 15 November 2026
+Contact center agents apply these clauses when rebooking customers whose flights were cancelled by the Denver
+snowstorm. Field names refer to cancelled_bookings_denver_storm.csv (fields waiver_eligible,
+fare_class, fare_paid_usd, earliest_acceptable_departure) and
+flight_seat_availability.csv (fields flight_status, departure_datetime, fare_class_open).
+Each clause is a single rule that can be checked against those fields.
+1. Waiver scope and qualifying bookings
+1.1 This waiver applies to Southwest Airlines bookings whose original flight was cancelled between 15 and 18
+November 2026 inclusive, departing from or arriving at a station affected by the Denver snowstorm.
+1.2 Affected stations: DEN, MDW, LAS, PHX, BWI, HOU, DAL, LAX, OAK, SAN, STL, MCO, BNA, SMF.
+1.3 A booking qualifies only when it is flagged waiver_eligible = true in
+cancelled_bookings_denver_storm.csv. A booking flagged waiver_eligible = false is outside
+the waiver and is handled under Section 4, whatever its route or date.
+1.4 Agents do not re-assess eligibility. The flag in the cancelled bookings file is the decision.
+1.5 This waiver was issued on 15 November 2026 by Southwest Revenue Management and remains in force for
+travel through 23 November 2026.
+2. Rebooking travel window
+2.1 Rebooked travel must depart between 18 November 2026 and 23 November 2026 inclusive.
+2.2 The rebooked itinerary must keep the original origin and destination airport pair. Alternate-airport requests (for
+example, a different arrival city or a nearby airport) are out of scope for this waiver.
+2.3 A rebooked flight is usable only if its flight_status is not cancelled (flights marked scheduled or
+delayed may be used).
+2.4 A rebooked flight's departure_datetime must be at or after the booking's
+earliest_acceptable_departure. Earlier flights may not be offered, even if seats are open.
+2.5 Rebooking requests made after 23 November 2026, requests for travel departing outside the window in 2.1,
+and alternate-airport requests under 2.2 are not processed by agents. They go to Revenue Management for
+manual review.
+3. Fare treatment for eligible bookings
+3.1 No fare difference is applied to a waiver-eligible rebooking, in either direction: no additional amount is collected
+when the new fare is higher, and no difference is refunded when it is lower.
+3.2 The original booking's fare_paid_usd carries over unchanged (in USD) to the rebooked itinerary.
+3.3 The rebooked flight's fare_class_open need not match the original fare_class. The customer keeps the
+benefits of the original fare class.
+3.4 Change fees and same-day change charges are not applied to waiver-eligible rebookings.
+3.5 Members of one party may be rebooked on more than one flight when inventory does not allow the party to
+travel together. Each member keeps the fare treatment in 3.1 to 3.4; no fare penalty, change fee or fare
+difference applies to any member because the party is split. Every flight used must meet Section 2.
+3.6 On confirming a waiver rebooking, the agent records the documentation line STORM WAIVER DEN NOV26
+followed by the original confirmation number. For a split party, the same line and original confirmation number
+
+are recorded on each rebooked flight.
+4. Treatment of bookings not covered by the waiver
+4.1 Bookings flagged waiver_eligible = false keep the change and fare-difference rules of their original
+fare_class, as set out in the table below. Section 3 does not apply to them.
+fare_class Change
+permitted
+Fare difference Refund of unused value
+Wanna Get Away Yes Collected if the open fare on the new flight
+is higher
+Per standard fare rules
+Wanna Get Away Plus Yes Collected if the open fare on the new flight
+is higher
+Per standard fare rules
+Anytime Yes Collected if higher Refundable per standard
+rules
+Business Select Yes Collected if higher Refundable per standard
+rules
+4.2 Loyalty tier (None, A-List, A-List Preferred) does not change fare-difference treatment under this bulletin, for
+eligible or non-covered bookings.
+4.3 Non-covered bookings must still use flights that meet clauses 2.2 to 2.4. Requests outside those limits go to
+Revenue Management for manual review.
+4.4 The documentation line in 3.6 is not recorded on non-covered bookings.
+Prepared by Yolanda Prescott, Fare Rules Analyst. Approved by Garrett Whitlow, Manager, Pricing and Waiver Policy.
+Issued 15 November 2026, Southwest Airlines Revenue Management.
